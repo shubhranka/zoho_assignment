@@ -1,0 +1,12 @@
+.line-gray{
+  height: 1px;
+  width: 100%;
+  background-color: #ccc;
+  margin: 0 auto;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.heading{
+  margin: 1rem 0;
+}
